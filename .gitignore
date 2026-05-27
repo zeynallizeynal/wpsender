@@ -1,0 +1,27 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# Build artifacts
+go_build_*
+
+# IDE - IntelliJ IDEA
+.idea/
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# OS specific
+.DS_Store
+Thumbs.db
